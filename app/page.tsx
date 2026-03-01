@@ -28,29 +28,19 @@ const EXPERIENCE = [
     role: "Lead Analytics Engineer",
     company: "IDS GmbH (Allianz Group)",
     period: "Apr 2024 — Present",
-    points: [
-      "Lead a team of offshore analysts optimising the financial data warehouse powering the Portfolio Information Cockpit for portfolio performance, benchmarks, and sector classification.",
-      "Integrate ESG and taxonomy data into core reporting streams for sustainability-aligned investment reporting.",
-      "Produce quarterly peer competitor reports analysing mutual fund performance across a €580B asset base.",
-    ],
+    summary: "Financial data warehouse optimisation, ESG data integration, portfolio performance reporting, team lead for offshore analysts.",
   },
   {
     role: "Data Operations Specialist",
     company: "IDS GmbH (Allianz Group)",
     period: "Jan 2023 — Mar 2024",
-    points: [
-      "Maintained data warehouse processes for international asset management clients including Allianz Global Investors.",
-      "Managed performance reporting solutions and served as technical contact for internal account managers.",
-    ],
+    summary: "Data warehouse maintenance for asset management clients, performance reporting, client-facing technical support.",
   },
   {
     role: "Data Warehouse Specialist",
     company: "Deutsche Börse Group",
     period: "May 2021 — Dec 2022",
-    points: [
-      "Designed warehousing systems for consolidation and modelling of cleared financial assets data.",
-      "Implemented an automated robot for counterparty transaction disclosures, eliminating manual processing.",
-    ],
+    summary: "Warehousing systems for financial trade data, process automation, KPI dashboards, data modelling.",
   },
 ];
 
@@ -89,17 +79,14 @@ export default function Home() {
     <main className="min-h-screen">
       {/* Hero */}
       <section className="max-w-3xl mx-auto px-6 pt-24 pb-16">
-        <p className="text-sm text-sky-400 tracking-wide mb-3">
-          Lead Analytics Engineer — Asset Management
-        </p>
         <h1 className="text-4xl font-bold tracking-tight text-white mb-4">
           Keno Omogha
         </h1>
         <p className="text-base text-slate-400 leading-relaxed max-w-2xl">
-          I build data systems for investment management — warehouses, pipelines,
-          knowledge graphs, and analytics platforms. Currently at Allianz Group
-          working on portfolio performance reporting and ESG data integration
-          across a €580B asset base.
+          Analytics engineer working in data warehousing and financial data
+          systems. Currently at Allianz Group. I like building stuff on the
+          side, from information engineering to web apps to anything that
+          piques my interest to develop.
         </p>
 
         {/* Links */}
@@ -190,17 +177,10 @@ export default function Home() {
                 <h3 className="text-sm font-medium text-white">{job.role}</h3>
                 <span className="text-xs text-slate-500">{job.company}</span>
               </div>
-              <p className="text-xs text-slate-600 mb-2">{job.period}</p>
-              <ul className="space-y-1.5">
-                {job.points.map((point, i) => (
-                  <li
-                    key={i}
-                    className="text-sm text-slate-400 leading-relaxed"
-                  >
-                    {point}
-                  </li>
-                ))}
-              </ul>
+              <p className="text-xs text-slate-600 mb-1.5">{job.period}</p>
+              <p className="text-sm text-slate-400 leading-relaxed">
+                {job.summary}
+              </p>
             </div>
           ))}
         </div>
